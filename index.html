@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ericgenius Creations</title>
+  <meta name="description" content="Eric's professional portfolio – Web Development, Graphics Design, App Building, Animation, and Photo/Video Editing." />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<!-- ======= NAVBAR ======= -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">Eric<span>genius</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#koko" class="nav-link">Koko AI</a></li>
+      <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <i class="fas fa-bars" id="menuIcon"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- ======= HERO ======= -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <video autoplay loop muted playsinline class="hero-video">
+      <source src="https://raw.createusercontent.com/cf798a4b-7caa-465d-b8c3-9e38d8fc4c1d/" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content fade-in">
+    <p class="hero-label">Creative Portfolio</p>
+    <h1 class="hero-title">Welcome to <br /><span class="gradient-text">Ericgenius Creations</span></h1>
+    <p class="hero-sub">Blending code, design, and motion to create digital experiences that inspire and perform. Expertise in Web Dev, Graphics, Apps, and Animation.</p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn btn-primary">Explore Projects</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+    <i class="fas fa-chevron-down bounce"></i>
+  </a>
+</section>
+
+<!-- ======= ABOUT ======= -->
+<section id="about" class="section bg-dark">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal-left">
+        <div class="image-glow image-glow-cyan"></div>
+        <div class="image-glow image-glow-purple"></div>
+        <div class="image-frame">
+          <img src="https://raw.createusercontent.com/260d7969-2bd7-4541-a6ca-2e16842c6c15/" alt="Eric – Creative Digital Expert" />
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Crafting Digital Excellence Through Innovation</h2>
+        <p class="about-desc">Hello! I'm Eric, a passionate creative multi-hyphenate dedicated to pushing the boundaries of digital design and development. With years of experience across web technologies, app building, and visual arts, I bring a unique perspective that bridges the gap between high-level aesthetics and technical performance.</p>
+        <div class="about-stats">
+          <div>
+            <h4 class="stat-label">Experience</h4>
+            <p class="stat-text">Over 5+ years of delivering high-quality digital solutions for global clients.</p>
+          </div>
+          <div>
+            <h4 class="stat-label">Philosophy</h4>
+            <p class="stat-text">Design should not just look good, it must function perfectly and drive results.</p>
+          </div>
+        </div>
+        <div class="skills-wrap">
+          <span class="skill-tag">React</span><span class="skill-tag">Next.js</span><span class="skill-tag">Vite</span>
+          <span class="skill-tag">React Native</span><span class="skill-tag">Expo</span><span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Figma</span><span class="skill-tag">Adobe CC</span><span class="skill-tag">After Effects</span>
+          <span class="skill-tag">Premiere Pro</span><span class="skill-tag">Node.js</span><span class="skill-tag">Tailwind CSS</span>
+        </div>
+        <div class="about-btns">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-download"></i> Download CV</a>
+          <a href="#portfolio" class="btn btn-ghost">My Portfolio <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= SERVICES ======= -->
+<section id="services" class="section bg-darker">
+  <div class="container text-center">
+    <div class="section-header reveal-up">
+      <p class="section-label">What I Do</p>
+      <h2 class="section-title">Expert Solutions For Every Digital Need</h2>
+      <p class="section-sub">From conceptualization to deployment, I offer a comprehensive suite of services designed to help you scale and stand out in the digital landscape.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal-up">
+        <div class="service-icon icon-cyan"><i class="fas fa-code"></i></div>
+        <h3>Web Development</h3>
+        <p>Custom, modern, and high-performance websites tailored to your needs. From portfolios to complex web apps.</p>
+      </div>
+      <div class="service-card reveal-up">
+        <div class="service-icon icon-purple"><i class="fas fa-palette"></i></div>
+        <h3>Graphics Design</h3>
+        <p>Visually stunning designs that capture your brand identity. Logos, branding, and social media assets.</p>
+      </div>
+      <div class="service-card reveal-up">
+        <div class="service-icon icon-blue"><i class="fas fa-mobile-screen"></i></div>
+        <h3>App Building</h3>
+        <p>Native and cross-platform mobile applications that provide seamless user experiences on iOS and Android.</p>
+      </div>
+      <div class="service-card reveal-up">
+        <div class="service-icon icon-indigo"><i class="fas fa-wand-magic-sparkles"></i></div>
+        <h3>Animation</h3>
+        <p>Breathe life into your ideas with smooth motion graphics and 2D/3D animations that engage your audience.</p>
+      </div>
+      <div class="service-card reveal-up">
+        <div class="service-icon icon-pink"><i class="fas fa-film"></i></div>
+        <h3>Photo &amp; Video Editing</h3>
+        <p>Professional post-production for your visual content. Color grading, retouching, and cinematic editing.</p>
+      </div>
+      <div class="service-card reveal-up">
+        <div class="service-icon icon-emerald"><i class="fas fa-camera"></i></div>
+        <h3>Visual Content Creation</h3>
+        <p>Capturing moments and stories through high-quality photography and videography for any occasion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= PORTFOLIO ======= -->
+<section id="portfolio" class="section bg-dark">
+  <div class="container">
+    <div class="section-header reveal-up text-center">
+      <p class="section-label">Portfolio</p>
+      <h2 class="section-title">Recent Work Showcase</h2>
+      <div class="portfolio-filters" id="portfolioFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Web Development">Web Development</button>
+        <button class="filter-btn" data-filter="Graphics Design">Graphics Design</button>
+        <button class="filter-btn" data-filter="App Building">App Building</button>
+        <button class="filter-btn" data-filter="Animation">Animation</button>
+        <button class="filter-btn" data-filter="Photo & Video Editing">Photo &amp; Video</button>
+      </div>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid">
+      <div class="portfolio-card" data-category="Web Development">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Modern E-commerce Platform" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Web Development</span>
+          <h3>Modern E-commerce Platform</h3>
+          <p>A full-featured online store with real-time inventory and seamless checkout.</p>
+          <a href="#contact" class="btn btn-sm"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="Graphics Design">
+        <img src="https://images.unsplash.com/photo-1572044162444-ad60f128bde2?q=80&w=800&auto=format&fit=crop" alt="Brand Identity Design" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Graphics Design</span>
+          <h3>Brand Identity Design</h3>
+          <p>Minimalist and impactful branding for a tech startup including logo and guidelines.</p>
+          <a href="#contact" class="btn btn-sm"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="App Building">
+        <img src="https://images.unsplash.com/photo-1510511459019-5dee224ffb62?q=80&w=800&auto=format&fit=crop" alt="Fitness Tracker App" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">App Building</span>
+          <h3>Fitness Tracker App</h3>
+          <p>A mobile application to track workouts, nutrition, and health metrics.</p>
+          <a href="#contact" class="btn btn-sm"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="Animation">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop" alt="3D Product Animation" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Animation</span>
+          <h3>3D Product Animation</h3>
+          <p>A cinematic product reveal for a premium headphone brand.</p>
+          <a href="#contact" class="btn btn-sm"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="Photo & Video Editing">
+        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=800&auto=format&fit=crop" alt="Travel Documentary" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Photo &amp; Video Editing</span>
+          <h3>Travel Documentary</h3>
+          <p>Expertly color graded and edited cinematic travel vlog across Europe.</p>
+          <a href="#contact" class="btn btn-sm"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="Graphics Design">
+        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop" alt="Social Media Campaign" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Graphics Design</span>
+          <h3>Social Media Campaign</h3>
+          <p>Engaging motion graphics and static posts for a major beverage brand.</p>
+          <a href="#contact" class="btn btn-sm"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-cta text-center reveal-up">
+      <p>Want to see more of my work?</p>
+      <a href="#contact" class="cta-link">Let's discuss your project <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======= KOKO AI ======= -->
+<section id="koko" class="section bg-darker">
+  <div class="container">
+    <div class="koko-grid">
+      <div class="koko-info reveal-left">
+        <div class="ai-badge"><i class="fas fa-sparkles"></i> AI Powered</div>
+        <h2 class="section-title">Meet Koko, Your <span class="text-cyan">AI Companion</span></h2>
+        <p class="koko-desc">Curious about Eric's work? Have a specific question about his services? Try out our AI chat companion, Koko. It's built to provide instant answers and guide you through Eric's digital world.</p>
+        <ul class="koko-features">
+          <li><span class="feature-dot"></span>Ask about project details and case studies</li>
+          <li><span class="feature-dot"></span>Inquire about pricing and service availability</li>
+          <li><span class="feature-dot"></span>Get creative advice for your next big idea</li>
+        </ul>
+      </div>
+      <div class="koko-chat reveal-right">
+        <div class="chat-box">
+          <div class="chat-header">
+            <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+            <div>
+              <h4>Koko AI</h4>
+              <div class="online-status"><span class="dot-pulse"></span> Always online</div>
+            </div>
+          </div>
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-msg msg-ai">
+              <div class="msg-avatar ai-avatar"><i class="fas fa-robot"></i></div>
+              <div class="msg-bubble ai-bubble">Hello! I'm Koko, Eric's AI companion. How can I help you today? I can tell you about Eric's expertise in web development, graphics, or any other service.</div>
+            </div>
+          </div>
+          <form class="chat-input-area" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Type your message..." autocomplete="off" />
+            <button type="submit" class="send-btn" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
+          </form>
+          <p class="chat-disclaimer">Koko AI may provide information based on Eric's expertise. Always verify important details.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= TESTIMONIALS ======= -->
+<section id="testimonials" class="section bg-dark">
+  <div class="container">
+    <div class="section-header reveal-up text-center">
+      <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+      <h2 class="section-title">What Clients Say</h2>
+    </div>
+    <div class="testimonials-wrap">
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-card active">
+          <p class="testimonial-text">"Eric transformed our vision into a stunning reality. His attention to detail in both design and development is unmatched. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/80?u=sarah" alt="Sarah Johnson" />
+            <div><h4>Sarah Johnson</h4><span>CEO at TechStream</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The animation work Eric did for our product launch was phenomenal. It really captured our brand's essence and boosted our engagement significantly."</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/80?u=michael" alt="Michael Chen" />
+            <div><h4>Michael Chen</h4><span>Marketing Director</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Collaborating with Eric is a breeze. He is professional, responsive, and has a great eye for modern aesthetics. A true creative genius!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/80?u=esther" alt="Esther O." />
+            <div><h4>Esther O.</h4><span>Freelance Designer</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The app Eric built for us exceeded all expectations. Smooth performance, intuitive UI, and it was delivered on schedule. Exceptional work."</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/80?u=david" alt="David Wilson" />
+            <div><h4>David Wilson</h4><span>App Founder</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="ctrl-btn" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="ctrl-btn" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CONTACT ======= -->
+<section id="contact" class="section bg-darker">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Let's Create Something <span class="text-cyan">Extraordinary</span></h2>
+        <p class="section-sub">Whether you have a specific project in mind or just want to explore the possibilities, I'm always open to new collaborations and inquiries.</p>
+        <div class="contact-cards">
+          <a href="/cdn-cgi/l/email-protection#117463787274626579746326222451767c70787d3f727e7c" class="contact-card">
+            <div class="contact-icon icon-blue-bg"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-type">Email</span>
+              <p><span class="__cf_email__" data-cfemail="6b0e1902080e181f030e195c585e2b0c060a020745080406">[email&#160;protected]</span></p>
+              <small><span class="__cf_email__" data-cfemail="bedbccd7ddd9d1dac9d7d0888c87fed9d3dfd7d290ddd1d3">[email&#160;protected]</span></small>
+            </div>
+          </a>
+          <a href="https://wa.me/2348029006238" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-icon icon-green-bg"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <span class="contact-type">WhatsApp</span>
+              <p>+2348029006238</p>
+              <small>Chat with me instantly</small>
+            </div>
+          </a>
+          <a href="tel:+2347053897591" class="contact-card">
+            <div class="contact-icon icon-purple-bg"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-type">Call</span>
+              <p>+2347053897591</p>
+              <small>Available Mon–Fri, 9am–6pm</small>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Project Inquiry" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Tell me about your vision..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess" style="display:none">
+            <i class="fas fa-check-circle"></i> Message sent! Eric will get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">Eric<span>genius</span></a>
+        <p>Empowering brands with cutting-edge digital solutions. From code to creative, we build the future.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Graphics Design</a></li>
+          <li><a href="#services">App Building</a></li>
+          <li><a href="#services">Animation</a></li>
+          <li><a href="#services">Video Editing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p>Join our newsletter to receive the latest digital trends and updates.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Email Address" required />
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Ericgenius Creations. All rights reserved. Built with passion.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <button class="back-top" id="backTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+</body>
+</html>
